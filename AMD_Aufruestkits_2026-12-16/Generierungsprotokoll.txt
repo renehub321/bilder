@@ -1,0 +1,23 @@
+AMD upgrade-kit image — one-off local production, 2026-12-16
+
+Reason: customer inquiry on B0DG2SDXJ5 (KIT77846). The previous main image showed an
+ASUS PRIME A520M-K board and carton, while the kit contains an ASUS PRIME A520M-A II/CSM.
+
+Method: Pillow composite of real product photos (no AI image generation).
+Final deliverable: ASUS_PRIME_A520M-A_II_Ryzen7.jpg; 2000 x 2000 px; RGB JPEG (q92, 4:4:4);
+embedded sRGB ICC profile; white background RGB 255/255/255; product group 84.9 % x 84.8 %.
+
+Layout: carton back left, board upright back right (taller than the carton, overlapping only
+the carton's side face so "PRIME A520M-A II CSM" stays readable), Ryzen 7 badge and loose
+Ryzen 7 5700X CPU in the foreground. No seller logos, no added text, no reflections.
+
+Sources:
+- Board front: official ASUS product photo PRIME A520M-A II/CSM (asus.com product page,
+  2400 x 2400 PNG, file d8be9585-c151-49e6-8474-0d095b3620e8), white background keyed out.
+- Carton: official ASUS header image PRIME A520M-A II/CSM (board + CSM carton, 2400 x 2400
+  RGBA, file 111e4d0a-24c4-4512-aad8-03d094999b0c); carton cut out, faint reflection
+  (alpha < 60) removed.
+- Ryzen 7 badge and Ryzen 7 5700X CPU: cut from
+  AMD_Aufruestkits_2026-10-28/MSI_PRO_B550-S_WiFi6E_Ryzen7.jpg (this repository).
+
+Used for: KIT77846 (B0DG2SDXJ5) main + swatch image, DE/FR/IT/ES/NL/BE.
